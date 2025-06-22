@@ -79,7 +79,7 @@ Users can input their OpenAI API key, select from multiple models, and interact 
 
 - `chatbot.py` — Main chatbot interface
 - `common_utils.py` — Chat history export utilities
-- `pages/A_set_assistant_id.py` — Chat with a specified Assistant ID
+- `pages/A_set_assistant_id.py` — Chat with a specified Assistant ID. This is for local use, please don't publish your Openai API key on the Web.
 - `pages/A_set_api_key_assistant_id.py` — Chat with both API key and Assistant ID
 - `requirements.txt` — Python dependencies
 
